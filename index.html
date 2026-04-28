@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrie Juenger, Artist</title>
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --paper: #fffdfa;
+      --ink: #1f1d1a;
+      --muted: #6e675f;
+      --line: #ddd5ca;
+      --accent: #7a5c48;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { width: 100%; display: block; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(255,253,250,0.9);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(8px);
+    }
+    .nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 18px 0;
+    }
+    .brand { font-size: 1.25rem; letter-spacing: .02em; }
+    nav a { margin-left: 22px; color: var(--muted); }
+    .hero {
+      padding: 72px 0 52px;
+      display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px;
+      align-items: end;
+    }
+    .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .76rem; color: var(--muted); }
+    h1 {
+      font-size: clamp(2.6rem, 6vw, 5rem);
+      line-height: .96;
+      margin: 10px 0 20px;
+      font-weight: 500;
+    }
+    .hero p { max-width: 38rem; font-size: 1.1rem; color: #3d3934; }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 18px;
+    }
+    .section { padding: 28px 0 60px; }
+    .section-head {
+      display: flex; justify-content: space-between; align-items: end;
+      gap: 24px; margin-bottom: 22px;
+    }
+    h2 { font-size: 1.9rem; margin: 0; font-weight: 500; }
+    .muted { color: var(--muted); }
+    .grid {
+      display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px;
+    }
+    .piece { background: var(--paper); border: 1px solid var(--line); }
+    .piece.large { grid-column: span 7; }
+    .piece.medium { grid-column: span 5; }
+    .piece.small { grid-column: span 4; }
+    .ph {
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(135deg, #d8d1c8, #b6aa9d);
+      position: relative;
+      overflow: hidden;
+    }
+    .ph.tall { aspect-ratio: 3 / 4; }
+    .ph.video { aspect-ratio: 16 / 9; background: linear-gradient(135deg, #c4beb7, #8f8378); }
+    .ph::after {
+      content: "Artwork preview";
+      position: absolute; inset: auto 12px 12px auto;
+      font-size: .75rem; letter-spacing: .08em; text-transform: uppercase;
+      color: rgba(255,255,255,.85);
+    }
+    .meta { padding: 14px 16px 18px; }
+    .meta h3 { margin: 0 0 6px; font-size: 1.05rem; font-weight: 500; }
+    .meta p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .about {
+      display: grid; grid-template-columns: .8fr 1.2fr; gap: 28px;
+      align-items: start;
+    }
+    .portrait { aspect-ratio: 4 / 5; background: linear-gradient(135deg, #d4ccc1, #a29687); }
+    .list { padding-left: 18px; color: #3d3934; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 50px;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+    .button {
+      display: inline-block; margin-top: 18px; padding: 11px 16px;
+      border: 1px solid var(--ink); color: var(--paper); background: var(--ink);
+    }
+    @media (max-width: 860px) {
+      .hero, .about { grid-template-columns: 1fr; }
+      .piece.large, .piece.medium, .piece.small { grid-column: span 12; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Carrie Juenger</div>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#video">Video</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Photography, Mixed Media, Video</div>
+        <h1>Quiet, tactile work with a clean, gallery-style presentation.</h1>
+        <p>
+          This sample leans conventional in the good way: spacious, elegant, easy to navigate,
+          and serious enough for curators, applications, and people who just want to understand the work.
+        </p>
+        <a class="button" href="#work">View selected work</a>
+      </div>
+      <div class="card muted">
+        <strong>Suggested structure</strong><br><br>
+        Selected Work<br>
+        Series / Projects<br>
+        Video page with stills + embeds<br>
+        Short bio + CV / exhibitions PDF<br>
+        Contact / Instagram if desired
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head">
+        <h2>Selected Work</h2>
+        <div class="muted">A front page mix of mediums is totally fine here.</div>
+      </div>
+      <div class="grid">
+        <article class="piece large">
+          <div class="ph"></div>
+          <div class="meta"><h3>Untitled Mixed Media No. 4</h3><p>Mixed media on panel, 2025</p></div>
+        </article>
+        <article class="piece medium">
+          <div class="ph tall"></div>
+          <div class="meta"><h3>Window Study</h3><p>Archival pigment print, 2024</p></div>
+        </article>
+        <article class="piece small">
+          <div class="ph tall"></div>
+          <div class="meta"><h3>Interior with Red Cloth</h3><p>Photograph, 2025</p></div>
+        </article>
+        <article class="piece small">
+          <div class="ph"></div>
+          <div class="meta"><h3>Field Notes</h3><p>Collage and transfer, 2023</p></div>
+        </article>
+        <article class="piece small">
+          <div class="ph"></div>
+          <div class="meta"><h3>Night Garden</h3><p>Photograph, 2024</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="video" class="section">
+      <div class="section-head">
+        <h2>Video</h2>
+        <div class="muted">One featured still, one sentence, one clean embed per project.</div>
+      </div>
+      <div class="grid">
+        <article class="piece large">
+          <div class="ph video"></div>
+          <div class="meta"><h3>Memento Piece</h3><p>Single-channel video, 6:24, 2025</p></div>
+        </article>
+        <article class="piece medium">
+          <div class="card">
+            <p>
+              Video work usually deserves its own breathing room. On the real site, this card would become
+              a Vimeo embed, screening history, and a brief project note.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head">
+        <h2>About</h2>
+      </div>
+      <div class="about">
+        <div class="portrait"></div>
+        <div class="card">
+          <p>
+            Carrie Juenger is a St. Louis-based artist working across photography, mixed media, and moving image.
+            Her work explores memory, texture, domestic space, and the emotional residue of objects and images.
+          </p>
+          <p>
+            This section should stay short. Let the work do the heavy lifting, with a simple link to a CV,
+            exhibitions list, or downloadable portfolio PDF.
+          </p>
+          <ul class="list">
+            <li>1 short bio paragraph</li>
+            <li>1 downloadable CV PDF</li>
+            <li>Optional exhibitions / screenings list</li>
+            <li>Simple contact method</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      Carrie Juenger, Artist · contact@domain.com · Instagram optional
+    </div>
+  </footer>
+</body>
+</html>
